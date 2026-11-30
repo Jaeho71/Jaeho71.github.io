@@ -1,4 +1,4 @@
-## Hi there 👋
+## 반갑습니다.👋
 
 <!--
 **Jaeho71/Jaeho71** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
